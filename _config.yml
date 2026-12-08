@@ -12,7 +12,7 @@ site_theme               : "air" # The available themes options are "default", "
 title                    : "Yujeong Jeong"
 title_separator          : "-"
 name                     : &name "Yujeong Jeong"
-description              : &description "Knowledge-guided AI for environmental modeling — differentiable hybrid models, GHG spatial modeling, and climate technology cooperation analysis. Models, code, and data by Yujeong Jeong."
+description              : &description "Yujeong Jeong turns climate and data problems that have no right answer into decisions people actually use. Case studies, side projects and research."
 url                      : https://mongbleu.github.io # The base hostname & protocol for your site
 baseurl                  : "" # the subpath of your site, e.g. "/blog" — must stay empty for a user site
 repository               : "mongbleu/mongbleu.github.io"
@@ -28,7 +28,7 @@ author:
   avatar           : "profile.png"
   name             : "Yujeong Jeong"
   pronouns         :
-  bio              : "Knowledge-guided AI for environmental modeling · GHG spatial modeling · Climate technology cooperation"
+  bio              : "Climate and data problems → decisions people use. Researcher at NIGT, Seoul."
   location         : "Seoul, Republic of Korea"
   employer         : "National Institute of Green Technology"
   uri              :

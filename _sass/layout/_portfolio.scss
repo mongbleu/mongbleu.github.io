@@ -1,0 +1,139 @@
+/* ==========================================================================
+   Portfolio additions (home hero, work cards, case pages, side projects)
+   Uses the theme's CSS variables so light and dark modes both work.
+   ========================================================================== */
+
+/* Home hero */
+.splash .hero {
+  padding: 2.5em 0 1.5em;
+  margin-bottom: 1em;
+}
+
+.hero__name {
+  margin: 0 0 0.6em;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--global-base-color);
+}
+
+.hero__line {
+  margin: 0 0 0.6em;
+  max-width: 22em;
+  font-size: clamp(1.75rem, 4vw, 2.6rem);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.hero__sub {
+  max-width: 38em;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.hero__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6em;
+  margin-top: 1.4em;
+
+  .btn { margin: 0; }
+}
+
+.section-title {
+  margin: 0 0 1em;
+  font-size: 1.4rem;
+}
+
+/* Work cards (feature_row on the home page) */
+.splash .feature__wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.2em;
+  padding-bottom: 2em;
+
+  &::after { display: none; }
+}
+
+.splash .feature__item {
+  width: auto !important;
+  margin: 0 !important;
+  float: none !important;
+  font-size: 1rem;
+
+  .archive__item {
+    height: 100%;
+    padding: 1.2em 1.2em 0.4em;
+    border: 1px solid var(--global-border-color);
+    border-radius: 6px;
+    background: var(--global-bg-color);
+  }
+
+  .archive__item-title {
+    margin-top: 0.2em;
+    font-size: 1.15rem;
+    line-height: 1.3;
+  }
+
+  .archive__item-excerpt p {
+    margin: 0 0 0.55em;
+    font-size: 0.95rem;
+    line-height: 1.45;
+  }
+
+  .archive__item-excerpt strong {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--global-base-color);
+  }
+}
+
+.card-tag {
+  font-size: 0.8rem;
+  color: var(--global-text-color-light);
+}
+
+/* "Also" blocks under the cards */
+.also {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2em;
+  padding-bottom: 2em;
+
+  h2 { margin-top: 0; font-size: 1.2rem; }
+  p { font-size: 1rem; }
+}
+
+/* Case pages */
+.facts thead { display: none; }
+.facts td:first-child { white-space: nowrap; }
+
+.case-lead {
+  font-size: 1.2rem;
+  line-height: 1.5;
+}
+
+.case-note {
+  font-size: 0.9rem;
+  color: var(--global-text-color-light);
+}
+
+.case-back {
+  margin-top: 2.5em;
+}
+
+.side-meta {
+  margin-top: -0.6em;
+  font-size: 0.9rem;
+  color: var(--global-text-color-light);
+}
+
+/* Tables that stack on phones */
+@media (max-width: 600px) {
+  .stack-table thead { display: none; }
+  .stack-table tr {
+    display: grid;
+    padding: 0.6em 0;
+    border-bottom: 1px solid var(--global-border-color);
+  }
+  .stack-table td { border: 0; padding: 0.15em 0; }
+}
