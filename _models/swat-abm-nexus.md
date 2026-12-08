@@ -24,7 +24,7 @@ The coupling makes food–water–biodiversity trade-offs visible as an emergent
 
 ## Where this is going
 
-The NSGA-II agents optimize a fixed objective — they do not learn. The direction I am developing for doctoral research replaces the optimization core with **reinforcement learning**, coupled to a hydrology–agriculture simulator in the spirit of the [GEB framework](https://github.com/GEB-model), so that agents adapt their strategy as the basin changes and can be interrogated for what policy actually shifted behavior.
+The NSGA-II agents optimize a fixed objective — they do not learn. The direction I would take it next replaces the optimization core with **reinforcement learning**, coupled to a hydrology–agriculture simulator in the spirit of the [GEB framework](https://github.com/GEB-model), so that agents adapt their strategy as the basin changes and can be interrogated for what policy actually shifted behavior.
 
 ## Related output
 

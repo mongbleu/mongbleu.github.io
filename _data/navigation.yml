@@ -3,19 +3,28 @@
 # from the header; the page itself still builds if it exists.
 
 main:
+  - title: "Work"
+    url: /#work
+
+  - title: "Side Projects"
+    url: /side-projects/
+
   - title: "Research"
     url: /research/
 
   - title: "Publications"
     url: /publications/
 
-  - title: "Models & Data"
-    url: /models/
-
-  - title: "CV"
+  - title: "Resume"
     url: /cv/
 
+# Re-enable once the first reading note is written (page: _pages/reading.md):
+#  - title: "Reading"
+#    url: /reading/
+
 # Re-enable these once there is real content behind them:
+#  - title: "Models & Data"   (still reachable from /research/ and the home page)
+#    url: /models/
 #  - title: "Talks"
 #    url: /talks/
 #  - title: "Teaching"
