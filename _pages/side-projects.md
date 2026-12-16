@@ -26,7 +26,7 @@ Not everything here is an app. In 2021 I led a team of ten that turned a student
 
 **Problem.** Our club had plenty of ideas about everyday environmental action, but no evidence that anyone outside the club would care enough to pay for them.
 
-**What I did.** I set the concept: a magazine built on questions about daily life, in three chapters, *Way to look*, *Way to think* and *Way to do*. I led ten people from planning and interviews to a 130-page printed first issue with two add-ons, a sticker pack and an engraved straw set. We then put it to the market as a Wadiz crowdfunding campaign (October 7–19, 2021), with all proceeds pledged to ChildFund Korea's climate campaign for children vulnerable to climate change.
+**What I did.** I set the concept: a magazine built on questions about daily life, in three chapters, *Way to look*, *Way to think* and *Way to do*. I led ten people from planning and interviews to a 130-page printed first issue with two add-ons, a sticker pack and an engraved straw set. We then put it to the market as a Wadiz crowdfunding campaign (October 7–19, 2021), with all profit after production costs pledged to ChildFund Korea's climate campaign for children vulnerable to climate change.
 
 **Result.** 52 backers funded it to 130% of the goal, ₩1,307,800 in 13 days.
 
