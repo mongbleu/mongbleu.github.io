@@ -6,7 +6,7 @@ excerpt: "A process-based hydrological model coupled with an NSGA-II behavioral 
 date: 2026-01-05
 ---
 
-**Status:** manuscript in preparation · presented at EGU 2025 and EGU 2023 (both oral) · code release planned
+**Status:** presented at EGU 2025 and EGU 2023 (both oral) · code release planned
 
 ## What it does
 
@@ -28,7 +28,6 @@ The NSGA-II agents optimize a fixed objective — they do not learn. The directi
 
 ## Related output
 
-- Jeong, Y., Jo, H. W., & Lee, W. K. *Watershed-based FWB (Food–Water–Biodiversity) Nexus Assessment using SWAT-ABM: A Case Study in the Yeongsan River Basin of the Republic of Korea.* Manuscript in preparation.
 - Jeong, Y. (2025, May). Oral presentation, European Geosciences Union, Vienna.
 - Jeong, Y. (2023, April). *Assessing the Sustainability in Water Use under Different Agricultural Management Planning in Yeongsan-River Basin.* Oral presentation, European Geosciences Union, Vienna.
 
