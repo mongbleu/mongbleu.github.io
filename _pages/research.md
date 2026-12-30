@@ -29,7 +29,7 @@ Environmental decisions are made exactly where observations are thinnest — a c
 Hydrological models treat human water use as a boundary condition. It is not — it is a decision, made repeatedly, under uncertainty, by agents who learn.
 
 **SWAT–ABM coupling at basin scale.** I coupled a process-based hydrological model (SWAT) with an NSGA-II behavioral model, simulating roughly one million farming households in the Yeongsan River Basin under climate and management scenarios, to assess food–water–biodiversity trade-offs.
-→ [Model details](/models/swat-abm-nexus/) · EGU 2025 (oral), EGU 2023 (oral) · manuscript in preparation
+→ [Model details](/models/swat-abm-nexus/) · EGU 2025 (oral), EGU 2023 (oral)
 
 **Where I want to take it.** NSGA-II agents optimize a fixed objective; they do not *learn*. The direction I would take it next replaces the optimization core with reinforcement learning, coupled to a hydrology–agriculture simulator in the spirit of the GEB framework — agents that adapt their strategy as the basin changes, and that can be interrogated for what policy actually shifted behavior.
 
