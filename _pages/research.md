@@ -14,7 +14,7 @@ Three threads, one question: **how much of a physical model should survive insid
 Environmental decisions are made exactly where observations are thinnest — a county with no flux tower, a forest with no inventory plot, a basin with three gauges. Pure data-driven models extrapolate badly there; pure process models are too rigid to absorb what data does exist. My work sits on the seam.
 
 **Differentiable process models.** In the wildfire work, I reformulated a Rothermel-type fire-spread model as a differentiable CNN layer, so gradients flow through the physics. The physical structure constrains learning where burned-area observations are sparse, instead of the network inventing its own dynamics.
-→ [Crown base height model](/models/crown-base-height/) · manuscript under review at *Ecological Informatics* · patent KR 10-2025-0189148
+→ [Crown base height model](/models/crown-base-height/) · Jeong et al. (2026), *Ecological Informatics* — [DOI](https://doi.org/10.1016/j.ecoinf.2026.104214) · patent KR 10-2025-0189148
 
 **Allometry as an inductive bias.** Crown base height across 36 tree species is not learnable from plot data alone. Embedding allometric forest structure relationships into the model keeps predictions physically ordered — crown base below crown top, monotone in stand density — in species with a handful of observations.
 → [Trained model, maps, and training data on Zenodo](https://doi.org/10.5281/zenodo.21736584)

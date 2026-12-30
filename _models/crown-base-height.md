@@ -6,7 +6,7 @@ excerpt: "Allometric forest structure embedded in a machine learning model to pr
 date: 2026-01-15
 ---
 
-**Status:** trained model and data released · manuscript under review (*Ecological Informatics*) · Korean patent pending (KR 10-2025-0189148)
+**Status:** trained model and data released · published in [*Ecological Informatics*](https://doi.org/10.1016/j.ecoinf.2026.104214) (2026) · Korean patent pending (KR 10-2025-0189148)
 
 ## What it does
 
@@ -29,7 +29,7 @@ The CBH surface is the input layer of a crown fire simulation module, in which a
 
 ## Related output
 
-- Jeong, Y., Jo, H. W., Roh, M., Kim, S., & Lee, W. K. *A Hybrid Allometric–Machine Learning Model for Crown Base Height Prediction in the Republic of Korea.* Under review, *Ecological Informatics* (ECOINF-D-25-04526R1).
+- Jeong, Y., Jo, H. W., Kim, M., Roh, M., Kim, S., & Lee, W. K. (2026). *A Hybrid Allometric–Machine Learning Model for Crown Base Height Prediction in the Republic of Korea.* *Ecological Informatics*, 104214. [DOI: 10.1016/j.ecoinf.2026.104214](https://doi.org/10.1016/j.ecoinf.2026.104214)
 - Jeong, Y. (2025, August). Poster, Korean Society of Forest Science — **Best Poster Award**.
 
 ## Funding and context
