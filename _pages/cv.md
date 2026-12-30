@@ -43,7 +43,7 @@ B.A., French Language & Literature and B.E., Software Technology & Entrepreneurs
 
 - **Leadership:** Chief Editor, WAY:D magazine (2021), leading 10 members to 130% crowdfunding
 - **Awards:** Best Poster, Korean Society of Forest Science (2025); Best Paper, BK21 Eco-Leader Symposium (2023); Grand Prize, Korea Forest Service Forestry ICT Contest (2019)
-- **Publications:** 3 peer-reviewed papers (1 SCI) + 1 under review; 4 talks at AGU and EGU (2023–2025). [Full list](/publications/)
+- **Publications:** 4 peer-reviewed papers (2 SCI) + 2 under review; 4 talks at AGU and EGU (2023–2025). [Full list](/publications/)
 
 ## Skills & additional information
 
